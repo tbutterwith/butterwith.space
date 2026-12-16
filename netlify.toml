@@ -1,0 +1,5 @@
+# Serve the standalone harbour page from Netlify's static assets.
+[[redirects]]
+  from = "/harbour-signal-flags"
+  to = "/assets/harbour-signal-flags/index.html"
+  status = 200
