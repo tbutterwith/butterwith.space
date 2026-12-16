@@ -15,6 +15,9 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://butterwith.space/harbour-signal-flags</loc>
+  </url>
   
   <url>
     <loc>https://butterwith.space/photos/nice</loc>

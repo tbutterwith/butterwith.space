@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#254d54">
+  <meta name="description" content="Watch a changing harbour from the hilltop and greet the passing ships with maritime signal flags.">
+  <title>Harbour Signal Flags</title>
+  <link rel="canonical" href="https://butterwith.space/harbour-signal-flags">
+  <link rel="icon" href="/assets/icons/favicon.ico">
+  <link rel="stylesheet" href="/assets/harbour-signal-flags/harbour.css">
+</head>
+<body>
+  <main aria-label="Harbour Signal Flags">
+    <canvas id="harbour" role="img" aria-label="A painted hilltop above a bay with a flagpole, passing ships and tree branches along the right edge"></canvas>
+    <div class="edge-shade" aria-hidden="true"></div>
+    <header class="masthead">
+      <h1>Harbour Signal Flags</h1>
+    </header>
+    <div class="view-actions" aria-label="Scene controls">
+      <button class="glass icon-button" id="open-backgrounds" type="button" aria-label="Backgrounds" title="Backgrounds" aria-controls="background-picker" aria-expanded="false">
+        <span class="background-icon" aria-hidden="true"></span>
+      </button>
+      <button class="glass icon-button" id="pause" type="button" aria-label="Pause scene" title="Pause scene">
+        <span class="pause-icon" aria-hidden="true"></span>
+      </button>
+      <button class="glass icon-button" id="fullscreen" type="button" aria-label="Enter fullscreen" title="Enter fullscreen">
+        <span class="fullscreen-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+    <section class="locker background-picker" id="background-picker" aria-labelledby="background-heading" hidden>
+      <div class="locker-head">
+        <h2 id="background-heading">Backgrounds</h2>
+        <button id="close-backgrounds" class="close-button" type="button" aria-label="Close backgrounds">×</button>
+      </div>
+      <div class="background-options" id="background-options"></div>
+    </section>
+    <div id="ship-reply" class="ship-reply" aria-hidden="true">
+      <span id="reply-flags" class="flag-row" aria-hidden="true"></span>
+      <span id="reply-text"></span>
+    </div>
+    <div class="dock">
+      <section class="locker" id="locker" aria-label="Signal flags" hidden>
+        <div class="locker-head">
+          <h2>Signal flags</h2>
+          <button id="close-locker" class="close-button" type="button" aria-label="Close signal flags">×</button>
+        </div>
+        <div class="tabs" aria-label="Choose how to select flags">
+          <button type="button" id="show-guide" aria-pressed="true" aria-controls="guide">Signal guide</button>
+          <button type="button" id="show-flags" aria-pressed="false" aria-controls="flag-grid">Individual flags</button>
+        </div>
+        <div id="guide" class="guide"></div>
+        <div id="flag-grid" class="flag-grid" hidden></div>
+        <div class="tray">
+          <div class="tray-head">
+            <h3>Hoist order <span>· top to bottom</span></h3>
+            <button type="button" id="clear-flags" class="text-button" disabled>Clear</button>
+          </div>
+          <p id="tray-hint" class="tray-hint">Choose up to three flags to raise together.</p>
+          <ol id="selected-flags" class="selected-flags" aria-label="Selected flags in hoist order"></ol>
+        </div>
+        <div class="locker-actions">
+          <button type="button" id="raise-flags" class="primary" disabled>Raise flags</button>
+          <button type="button" id="lower-flags" class="secondary" disabled>Lower</button>
+        </div>
+        <label class="reply-caption-setting">
+          <span>Show reply captions</span>
+          <input id="show-reply-captions" type="checkbox" role="switch" checked>
+        </label>
+      </section>
+      <div class="dock-row">
+        <button class="glass dock-button" id="open-locker" type="button" aria-controls="locker" aria-expanded="false">
+          <span class="dock-flag" aria-hidden="true"></span>
+          <span>Signal flags</span>
+          <span class="chevron" aria-hidden="true"></span>
+        </button>
+        <span class="scene-status" id="scene-status" hidden></span>
+      </div>
+    </div>
+    <p class="sr-only" role="status" id="announcement"></p>
+  </main>
+  <noscript>Enable JavaScript to watch the harbour and raise signal flags.</noscript>
+  <img id="bay-image" alt="" hidden src="/assets/harbour-signal-flags/bay-distant-village.jpg">
+  <img id="city-background-image" alt="" hidden src="/assets/harbour-signal-flags/city-port-distant-hd.jpg">
+  <img id="countryside-background-image" alt="" hidden src="/assets/harbour-signal-flags/countryside-inlet-hd.jpg">
+  <img id="ocean-background-image" alt="" hidden src="/assets/harbour-signal-flags/ocean-harbour-hd.jpg">
+  <img id="volcanic-background-image" alt="" hidden src="/assets/harbour-signal-flags/volcanic-anchorage-hd.jpg">
+  <img id="coaster-image" alt="" hidden src="/assets/harbour-signal-flags/coaster.png">
+  <img id="freighter-image" alt="" hidden src="/assets/harbour-signal-flags/freighter.png">
+  <img id="tug-image" alt="" hidden src="/assets/harbour-signal-flags/tug.png">
+  <img id="launch-image" alt="" hidden src="/assets/harbour-signal-flags/launch.png">
+  <img id="fishing-image" alt="" hidden src="/assets/harbour-signal-flags/fishing.png">
+  <img id="cutter-image" alt="" hidden src="/assets/harbour-signal-flags/cutter.png">
+  <img id="schooner-image" alt="" hidden src="/assets/harbour-signal-flags/schooner.png">
+  <img id="mast-image" alt="" hidden src="/assets/harbour-signal-flags/mast.png">
+  <img id="fir-image" alt="" hidden src="/assets/harbour-signal-flags/niwaki-watercolour.png">
+  <script defer src="/assets/harbour-signal-flags/flags.js"></script>
+  <script defer src="/assets/harbour-signal-flags/backgrounds.js"></script>
+  <script defer src="/assets/harbour-signal-flags/scene.js"></script>
+  <script defer src="/assets/harbour-signal-flags/controls.js"></script>
+</body>
+</html>
