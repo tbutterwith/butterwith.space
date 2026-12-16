@@ -64,6 +64,9 @@ function generateSitemap(posts, photos) {
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>${baseUrl}/harbour-signal-flags</loc>
+  </url>
   ${contentPages
     .map(({ path: contentPath, date }) => {
       return `
